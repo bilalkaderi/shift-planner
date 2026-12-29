@@ -1,0 +1,17 @@
+generator client{
+    provider            ="prisma-client"
+    output              ="../src/generated/prisma"
+    moduleFormat        ="cjs"
+    importFileExtension =""
+}
+
+datasource db{
+    provider = "postgresql"
+}
+
+model Business{
+    id        String @id @default(uuid())
+    name      String
+    timezone  String @default("Europe/Berlin")
+    createdAt DateTime @default(now())
+}
