@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.next/
+.env
+.env.local
+shift-planner-plan.md
+shift-planner-full-plan.md
