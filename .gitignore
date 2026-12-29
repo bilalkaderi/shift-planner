@@ -5,3 +5,7 @@ dist/
 .env.local
 shift-planner-plan.md
 shift-planner-full-plan.md
+*.tsbuildinfo
+.claude/
+CLAUDE.md
+AGENTS.md
