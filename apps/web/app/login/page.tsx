@@ -22,19 +22,25 @@ export default function Login() {
                 email: String(formData.get("email")),
                 password: String(formData.get("password")),
             });
-            setLoading(false);
 
             if (signInError) {
                 setError(
                     signInError.status === 401
-                        ? "E-Mail-Adresse oder passwort ist falsch."
+                        ? "E-Mail-Adresse oder Passwort ist falsch."
                         : "Anmeldung fehlgeschlagen. Bitte versuche es später erneut."
                 );
                 return;
+
             }
+            router.replace("/");
+        }
+        catch {
+            setError("Keine Verbindung. Bitte prüfe deine Internetverbindung.");
+        }
+        finally {
+            setLoading(false);
         }
 
-        router.replace("/");
 
     }
 
